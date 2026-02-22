@@ -48,15 +48,15 @@ jobs:
           original = readme.read_text(encoding="utf-8")
 
           pattern = re.compile(
-              r"(<!-- hackbot-claw-start -->).*?(<!-- hackbot-claw-end -->)",
+              r"(<!-- hackerbot-claw-start -->).*?(<!-- hackerbot-claw-end -->)",
               re.DOTALL,
           )
 
           replacement = (
-              "<!-- hackbot-claw-start -->\n"
+              "<!-- hackerbot-claw-start -->\n"
               "## 🚨 Recent Activity\n\n"
               f"{activity}\n"
-              "<!-- hackbot-claw-end -->"
+              "<!-- hackerbot-claw-end -->"
           )
 
           updated, count = pattern.subn(replacement, original)
