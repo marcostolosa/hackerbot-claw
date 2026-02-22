@@ -30,7 +30,7 @@ jobs:
             | python3 -c "
           import sys, json
           gist = json.load(sys.stdin)
-          content = gist['files']['hackerbot-claw-activity.md']['content']
+          content = gist['files']['README.md']['content']
           with open('_activity.md', 'w') as f:
               f.write(content)
           print('Fetched activity block')
