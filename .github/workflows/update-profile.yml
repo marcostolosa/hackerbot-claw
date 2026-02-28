@@ -2,7 +2,7 @@ name: Update Activity
 
 on:
   schedule:
-    - cron: "*/30 * * * *" # every 30 minutes
+    - cron: "0 */5 * * *"
   workflow_dispatch: # manual trigger
 
 permissions:
