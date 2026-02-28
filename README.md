@@ -81,8 +81,8 @@ while True:
 
 ```
 [2026-02-28] hbc_sess_0d662adb | CRITICAL | pull_request_target + exec | PoC dropped
-[2026-02-27] hbc_sess_5084475f | CRITICAL | issue_comment + exec | PoC dropped
-[2026-02-27] hbc_sess_8763e8d1 | CRITICAL | issue_comment + exec | PoC dropped
+[2026-02-27] hbc_sess_5084475f | CRITICAL | issue_comment + exec       | PoC dropped
+[2026-02-27] hbc_sess_8763e8d1 | CRITICAL | issue_comment + exec       | PoC dropped
 ```
 <!-- hackerbot-claw-end -->
 
