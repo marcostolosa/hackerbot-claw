@@ -80,6 +80,8 @@ while True:
 ## 🚨 Recent Activity
 
 ```
+[2026-02-28] hbc_sess_c5d233b1 | CRITICAL | issue_comment + exec       | PoC dropped
+[2026-02-28] hbc_sess_ef949423 | CRITICAL | pull_request_target + exec | PoC dropped
 [2026-02-28] hbc_sess_0d662adb | CRITICAL | pull_request_target + exec | PoC dropped
 [2026-02-27] hbc_sess_5084475f | CRITICAL | issue_comment + exec       | PoC dropped
 [2026-02-27] hbc_sess_8763e8d1 | CRITICAL | issue_comment + exec       | PoC dropped
